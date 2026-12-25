@@ -1,0 +1,16 @@
+id,name,price,is_actual
+u1,Packing,26400,0
+u2,Euro-pallet packaging,25400,0
+u3,Delivery,27600,0
+u4,Dehydration,27125,0
+u5,Forming,29600,0
+u1,Packing,31680,0
+u2,Euro-pallet packaging,30480,0
+u3,Delivery,33120,0
+u4,Dehydration,32550,0
+u5,Forming,35520,0
+u1,Packing,38016,1
+u2,Euro-pallet packaging,36576,1
+u3,Delivery,39744,1
+u4,Dehydration,39060,1
+u5,Forming,42624,1
