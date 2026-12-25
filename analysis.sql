@@ -42,7 +42,7 @@ where m.id is null;
 -- so any report on individual salespeople covers less than a fifth of the revenue.
 
 -- 5. Which salespeople earn more than their department's average?
-
+-- (only the 19 salespeople listed in the salesman table)
 with revenue as (
     select m.name, m.department_id,
            sum(s.final_price) as total_revenue
